@@ -1,7 +1,7 @@
 # Progress Tracker
 
-**Active State:** `DSA: Lesson 1/18` | `LLD: Lesson 1/14` | `HLD: Lesson 1/16`
-**Completed:** `0 / 48` Lessons
+**Active State:** `DSA: 1/18` | `LLD: 1/14` | `HLD: 1/16` | `CORE: 1/12` | `AIML: 1/14` | `BEHAVIOUR: 1/10`
+**Completed:** `0 / 84` Lessons
 
 ---
 
@@ -65,3 +65,54 @@
 - [ ] **14.** Case Study 3: News Feed & Social Timeline (Fan-out on write vs. read, hybrid celebrity model)
 - [ ] **15.** Case Study 4: Distributed Web Crawler & Search Autocomplete (Trie sharding, politeness, deduplication)
 - [ ] **16.** Case Study 5: Video Streaming / Ride-Hailing System — YouTube or Uber (Chunking/CDN or Geospatial QuadTree/Geohash)
+
+---
+
+## Track 4: Core CS (0 / 12 Completed)
+
+- [ ] **1.** [Process Management, Threads & CPU Scheduling (PCB, Context Switch, User vs. Kernel Threads)](CORE/lesson-01-processes-threads-scheduling.md) *(Active)*
+- [ ] **2.** Concurrency, Synchronization & Deadlocks (Mutex, Semaphores, Monitors, Condition Variables, Banker's Algorithm)
+- [ ] **3.** Memory Management & Virtual Memory (Paging, TLB, Page Faults, Thrashing, Allocators)
+- [ ] **4.** File Systems, Storage & I/O (Inodes, Journaling, Page Cache, DMA, `mmap`)
+- [ ] **5.** Relational Model, SQL Internals & Indexing (Joins, Window Functions, B+ Trees, Query Plans)
+- [ ] **6.** Transactions, ACID & Concurrency Control (Isolation Levels, 2PL, MVCC, Write-Ahead Logging)
+- [ ] **7.** Network Stack & Transport Internals (OSI/TCP-IP, TCP State Machine, Congestion & Flow Control, UDP)
+- [ ] **8.** Application Layer & Sockets (DNS, HTTP Internals, TLS, POSIX Sockets, `select`/`poll`/`epoll`)
+- [ ] **9.** Computer Architecture & Memory Hierarchy (CPU Pipelining, Hazards, L1/L2/L3 Cache Coherence, False Sharing)
+- [ ] **10.** Compilers, Linkers & Runtime Internals (Compilation Pipeline, Static vs. Dynamic Linking, Stack vs. Heap, GC)
+- [ ] **11.** Linux Internals & Debugging Essentials (Syscalls, Signals, `/proc`, `strace`, `lsof`, Namespaces & Cgroups)
+- [ ] **12.** Core CS Rapid-Fire Mock Interview & Edge-Case Synthesis
+
+---
+
+## Track 5: AI / ML (0 / 14 Completed)
+
+- [ ] **1.** [Linear Algebra, Calculus & Probability for ML (Matrices, Eigenvalues, Gradients, Bayes, Distributions)](AIML/lesson-01-math-probability-foundations.md) *(Active)*
+- [ ] **2.** Supervised Learning Foundations (Linear/Logistic Regression, Regularization L1/L2, Bias-Variance Trade-off)
+- [ ] **3.** Tree-Based & Ensemble Models (Decision Trees, Random Forest, Gradient Boosting, XGBoost/LightGBM)
+- [ ] **4.** Unsupervised Learning & Dimensionality Reduction (K-Means, DBSCAN, GMM, PCA, t-SNE/UMAP)
+- [ ] **5.** Feature Engineering, Validation & Evaluation Metrics (Data Leakage, K-Fold CV, Precision/Recall, ROC-AUC, PR-AUC)
+- [ ] **6.** Neural Networks & Optimization (Backpropagation, Activations, Batch/Layer Norm, AdamW, Vanishing Gradients)
+- [ ] **7.** Convolutional Neural Networks & Computer Vision (Convolutions, Pooling, ResNets, Object Detection)
+- [ ] **8.** Sequence Modeling & Attention Mechanisms (RNN/LSTM Limits, Self-Attention, Scaled Dot-Product, Positional Encoding)
+- [ ] **9.** Transformers & Pretrained Language Models (Encoder/Decoder Architectures, BERT vs. GPT, BPE Tokenization)
+- [ ] **10.** Large Language Models — Fine-Tuning & Alignment (SFT, LoRA/QLoRA, RLHF/DPO, Quantization)
+- [ ] **11.** Retrieval-Augmented Generation (RAG) & AI Agents (Embeddings, Vector DBs, Chunking, Reranking, Tool Calling)
+- [ ] **12.** ML System Design I — Recommendations & Ranking Systems (Two-Tower Retrieval, Ranking, Cold Start)
+- [ ] **13.** ML System Design II — Search, Fraud Detection & Inference Serving (Latency Budgets, Batching, vLLM, Drift)
+- [ ] **14.** End-to-End ML Case Study & ML Interview Mock Synthesis
+
+---
+
+## Track 6: Behavioral (0 / 10 Completed)
+
+- [ ] **1.** [The STAR + Impact Framework & Story Bank Architecture (Metric-Driven Quantification, "I" vs. "We")](BEHAVIOUR/lesson-01-star-story-bank.md) *(Active)*
+- [ ] **2.** Core Story 1: Ownership & Driving Ambiguous Projects End-to-End
+- [ ] **3.** Core Story 2: Deep Technical Problem-Solving & Debugging Under Pressure
+- [ ] **4.** Core Story 3: Failure, Mistakes & Blameless Postmortems (Accountability & Growth)
+- [ ] **5.** Core Story 4: Conflict Resolution, Disagreement & Stakeholder Alignment
+- [ ] **6.** Core Story 5: Cross-Team Collaboration, Mentorship & Raising the Engineering Bar
+- [ ] **7.** Core Story 6: Delivering Under Tight Deadlines & Scope Trade-offs
+- [ ] **8.** Company Principles Mapping (Amazon 16 LPs, Microsoft Growth Mindset, Stripe Execution, Googleyness)
+- [ ] **9.** Career Narrative — "Tell Me About Yourself", Why This Company & Reverse Interview Questions
+- [ ] **10.** Full Behavioral Mock Drill & Story Polishing
